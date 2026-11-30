@@ -1,14 +1,14 @@
 import org.jetbrains.kotlin.gradle.plugin.mpp.NativeBuildType
 
 plugins {
-    kotlin("multiplatform") version "2.4.20"
-    kotlin("plugin.serialization") version "2.4.20"
+    kotlin("multiplatform") version "2.4.21"
+    kotlin("plugin.serialization") version "2.4.21"
 }
 
-val ktorVersion = "3.5.2"
+val ktorVersion = "3.6.2"
 val coroutinesVersion = "1.11.0"
-val serializationVersion = "1.11.0"
-val ioVersion = "0.9.1"
+val serializationVersion = "1.13.0"
+val ioVersion = "0.9.3"
 
 group = "org.xuxiangjun.xhttp"
 
